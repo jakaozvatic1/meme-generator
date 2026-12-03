@@ -1,0 +1,7 @@
+
+services:
+  meme-generator:
+    build: .
+    container_name: meme-compose
+    ports:
+      - "5000:5000"
